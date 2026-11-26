@@ -1,0 +1,10 @@
+[
+  {
+    "event_id": "p2",
+    "op": "place",
+    "grant": "r1",
+    "tenant": "A",
+    "pool": "restricted",
+    "at": 21
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "event_id": "t1",
+    "op": "transfer",
+    "id": "t1",
+    "instance": "i1",
+    "tenant": "B",
+    "generation": 2,
+    "reason": "account_move"
+  },
+  {
+    "event_id": "g-old",
+    "op": "grant",
+    "id": "g-old",
+    "instance": "i1",
+    "tenant": "A",
+    "generation": 1,
+    "actor": "owner"
+  }
+]

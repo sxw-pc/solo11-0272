@@ -1,0 +1,14 @@
+[
+  {
+    "event_id": "m-old",
+    "op": "measure",
+    "id": "m-old",
+    "challenge": "c1",
+    "nonce": "nonce1",
+    "pool": "restricted",
+    "digest": "good",
+    "at": 16,
+    "attestation": "a-old",
+    "case": "q-old"
+  }
+]

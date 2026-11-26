@@ -1,0 +1,176 @@
+[
+  {
+    "command": "instance",
+    "input": {
+      "event_id": "i1",
+      "op": "register",
+      "id": "i1",
+      "node_uid": "n1",
+      "tenant": "A",
+      "cluster": "east",
+      "generation": 1
+    }
+  },
+  {
+    "command": "instance",
+    "input": {
+      "event_id": "g1",
+      "op": "grant",
+      "id": "g1",
+      "instance": "i1",
+      "tenant": "A",
+      "generation": 1,
+      "actor": "owner"
+    }
+  },
+  {
+    "command": "attest",
+    "input": {
+      "event_id": "b1",
+      "op": "baseline",
+      "id": "b1",
+      "pool": "restricted",
+      "digest": "good",
+      "generation": 1
+    }
+  },
+  {
+    "command": "attest",
+    "input": {
+      "event_id": "c1",
+      "op": "challenge",
+      "id": "c1",
+      "instance": "i1",
+      "node_uid": "n1",
+      "boot_generation": 1,
+      "nonce": "nonce1",
+      "issued": 10,
+      "expires": 20
+    }
+  },
+  {
+    "command": "attest",
+    "input": {
+      "event_id": "m1",
+      "op": "measure",
+      "id": "m1",
+      "challenge": "c1",
+      "nonce": "nonce1",
+      "pool": "restricted",
+      "digest": "good",
+      "at": 15,
+      "attestation": "a1",
+      "case": "q0"
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "q1",
+      "op": "case",
+      "id": "q1",
+      "attestation": "a1",
+      "reason": "manual_review"
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "v1",
+      "op": "vote",
+      "id": "v1",
+      "case": "q1",
+      "actor": "sue",
+      "role": "security",
+      "at": 16,
+      "decision": "approve"
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "v2",
+      "op": "vote",
+      "id": "v2",
+      "case": "q1",
+      "actor": "dan",
+      "role": "operator",
+      "at": 17,
+      "decision": "approve"
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "r1",
+      "op": "release",
+      "id": "r1",
+      "case": "q1",
+      "tenant": "A",
+      "pool": "restricted",
+      "starts": 18,
+      "expires": 30
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "p1",
+      "op": "place",
+      "grant": "r1",
+      "tenant": "A",
+      "pool": "restricted",
+      "at": 20
+    }
+  },
+  {
+    "command": "instance",
+    "input": {
+      "event_id": "t1",
+      "op": "transfer",
+      "id": "t1",
+      "instance": "i1",
+      "tenant": "B",
+      "generation": 2,
+      "reason": "account_move"
+    }
+  },
+  {
+    "command": "instance",
+    "input": {
+      "event_id": "g-old",
+      "op": "grant",
+      "id": "g-old",
+      "instance": "i1",
+      "tenant": "A",
+      "generation": 1,
+      "actor": "owner"
+    }
+  },
+  {
+    "command": "attest",
+    "input": {
+      "event_id": "m-old",
+      "op": "measure",
+      "id": "m-old",
+      "challenge": "c1",
+      "nonce": "nonce1",
+      "pool": "restricted",
+      "digest": "good",
+      "at": 16,
+      "attestation": "a-old",
+      "case": "q-old"
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "p2",
+      "op": "place",
+      "grant": "r1",
+      "tenant": "A",
+      "pool": "restricted",
+      "at": 21
+    }
+  }
+]

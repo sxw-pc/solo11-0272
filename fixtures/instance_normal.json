@@ -1,0 +1,20 @@
+[
+  {
+    "event_id": "i1",
+    "op": "register",
+    "id": "i1",
+    "node_uid": "n1",
+    "tenant": "A",
+    "cluster": "east",
+    "generation": 1
+  },
+  {
+    "event_id": "g1",
+    "op": "grant",
+    "id": "g1",
+    "instance": "i1",
+    "tenant": "A",
+    "generation": 1,
+    "actor": "owner"
+  }
+]

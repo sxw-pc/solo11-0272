@@ -1,0 +1,33 @@
+[
+  {
+    "event_id": "b1",
+    "op": "baseline",
+    "id": "b1",
+    "pool": "restricted",
+    "digest": "good",
+    "generation": 1
+  },
+  {
+    "event_id": "c1",
+    "op": "challenge",
+    "id": "c1",
+    "instance": "i1",
+    "node_uid": "n1",
+    "boot_generation": 1,
+    "nonce": "nonce1",
+    "issued": 10,
+    "expires": 20
+  },
+  {
+    "event_id": "m1",
+    "op": "measure",
+    "id": "m1",
+    "challenge": "c1",
+    "nonce": "nonce1",
+    "pool": "restricted",
+    "digest": "good",
+    "at": 15,
+    "attestation": "a1",
+    "case": "q0"
+  }
+]

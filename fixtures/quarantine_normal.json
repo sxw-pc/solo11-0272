@@ -1,0 +1,47 @@
+[
+  {
+    "event_id": "q1",
+    "op": "case",
+    "id": "q1",
+    "attestation": "a1",
+    "reason": "manual_review"
+  },
+  {
+    "event_id": "v1",
+    "op": "vote",
+    "id": "v1",
+    "case": "q1",
+    "actor": "sue",
+    "role": "security",
+    "at": 16,
+    "decision": "approve"
+  },
+  {
+    "event_id": "v2",
+    "op": "vote",
+    "id": "v2",
+    "case": "q1",
+    "actor": "dan",
+    "role": "operator",
+    "at": 17,
+    "decision": "approve"
+  },
+  {
+    "event_id": "r1",
+    "op": "release",
+    "id": "r1",
+    "case": "q1",
+    "tenant": "A",
+    "pool": "restricted",
+    "starts": 18,
+    "expires": 30
+  },
+  {
+    "event_id": "p1",
+    "op": "place",
+    "grant": "r1",
+    "tenant": "A",
+    "pool": "restricted",
+    "at": 20
+  }
+]
