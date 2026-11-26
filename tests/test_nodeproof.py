@@ -59,4 +59,9 @@ class SourceTests(unittest.TestCase):
         run(self.db,'instance',{'event_id':'grant-b','op':'grant','id':'grant-b','instance':'i1','tenant':'B','generation':2,'actor':'owner-b'})
         self.assertEqual(run(self.db,'attest',{'event_id':'late-proof','op':'measure','id':'late-proof','challenge':'c-real','nonce':'nonce-old','pool':'restricted','digest':'good','at':20,'attestation':'late','case':'late-case'})['decision'],'measurement_denied')
         self.assertIsNone(one(self.db,"SELECT * FROM attestations WHERE id='late'"))
+    def test_retire_revokes_placement_and_open_challenge(self):
+        self.normal()
+        self.assertEqual(run(self.db,'instance',{'event_id':'retire','op':'retire','instance':'i1','generation':2})['decision'],'instance_retired')
+        self.assertEqual(one(self.db,"SELECT status FROM placement_grants WHERE id='r1'")['status'],'revoked')
+        self.assertEqual(run(self.db,'quarantine',{'event_id':'retired-place','op':'place','grant':'r1','tenant':'A','pool':'restricted','at':21})['decision'],'placement_denied')
 
