@@ -1,0 +1,150 @@
+{
+  "source": {
+    "contacts": [
+      "probe",
+      "probe",
+      "link",
+      "link"
+    ],
+    "wires": [
+      [
+        0,
+        2,
+        "control"
+      ],
+      [
+        1,
+        3,
+        "control"
+      ],
+      [
+        2,
+        1,
+        "alarm"
+      ],
+      [
+        3,
+        0,
+        "alarm"
+      ]
+    ],
+    "bytes": [
+      17,
+      23,
+      31,
+      37
+    ]
+  },
+  "targets": {
+    "plant": {
+      "contacts": [
+        "probe",
+        "probe",
+        "link",
+        "link"
+      ],
+      "wires": [
+        [
+          0,
+          3,
+          "control"
+        ],
+        [
+          1,
+          2,
+          "control"
+        ],
+        [
+          3,
+          1,
+          "alarm"
+        ],
+        [
+          2,
+          0,
+          "alarm"
+        ]
+      ],
+      "reference": [
+        17,
+        23,
+        37,
+        31
+      ]
+    },
+    "depot": {
+      "contacts": [
+        "probe",
+        "probe",
+        "link",
+        "link"
+      ],
+      "wires": [
+        [
+          0,
+          2,
+          "control"
+        ],
+        [
+          1,
+          3,
+          "control"
+        ],
+        [
+          2,
+          1,
+          "alarm"
+        ],
+        [
+          3,
+          0,
+          "alarm"
+        ]
+      ],
+      "reference": [
+        17,
+        23,
+        31,
+        37
+      ]
+    }
+  },
+  "trials": {
+    "plant-crossed": [
+      "plant",
+      [
+        0,
+        1,
+        3,
+        2
+      ]
+    ],
+    "depot-direct": [
+      "depot",
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "plant-local-ordinary": [
+      "plant",
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "plant-other-isomorphism": [
+      "plant",
+      [
+        1,
+        0,
+        2,
+        3
+      ]
+    ]
+  }
+}
