@@ -1,0 +1,493 @@
+[
+  {
+    "command": "attest",
+    "input": {
+      "event_id": "base",
+      "id": "base",
+      "op": "baseline",
+      "pool": "restricted",
+      "digest": "gold",
+      "generation": 1
+    }
+  },
+  {
+    "command": "instance",
+    "input": {
+      "event_id": "left",
+      "id": "left",
+      "op": "register",
+      "node_uid": "uid-left",
+      "tenant": "A",
+      "cluster": "lab",
+      "generation": 1
+    }
+  },
+  {
+    "command": "instance",
+    "input": {
+      "event_id": "own-left",
+      "id": "own-left",
+      "op": "grant",
+      "instance": "left",
+      "tenant": "A",
+      "generation": 1,
+      "actor": "lab"
+    }
+  },
+  {
+    "command": "attest",
+    "input": {
+      "event_id": "ch-left",
+      "id": "ch-left",
+      "op": "challenge",
+      "instance": "left",
+      "node_uid": "uid-left",
+      "boot_generation": 1,
+      "nonce": "nonce-left",
+      "issued": 1,
+      "expires": 10
+    }
+  },
+  {
+    "command": "attest",
+    "input": {
+      "event_id": "m-left",
+      "id": "m-left",
+      "op": "measure",
+      "challenge": "ch-left",
+      "pool": "restricted",
+      "at": 3,
+      "nonce": "nonce-left",
+      "digest": "gold",
+      "attestation": "a-left",
+      "case": "auto-left"
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "q-left",
+      "id": "q-left",
+      "op": "case",
+      "attestation": "a-left",
+      "reason": "maintenance"
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "s-left",
+      "id": "s-left",
+      "op": "vote",
+      "case": "q-left",
+      "actor": "sec",
+      "role": "security",
+      "at": 5,
+      "decision": "approve"
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "o-left",
+      "id": "o-left",
+      "op": "vote",
+      "case": "q-left",
+      "actor": "ops",
+      "role": "operator",
+      "at": 6,
+      "decision": "approve"
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "g-left",
+      "id": "g-left",
+      "op": "release",
+      "case": "q-left",
+      "tenant": "A",
+      "pool": "restricted",
+      "starts": 20,
+      "expires": 23
+    }
+  },
+  {
+    "command": "instance",
+    "input": {
+      "event_id": "right",
+      "id": "right",
+      "op": "register",
+      "node_uid": "uid-right",
+      "tenant": "A",
+      "cluster": "lab",
+      "generation": 1
+    }
+  },
+  {
+    "command": "instance",
+    "input": {
+      "event_id": "own-right",
+      "id": "own-right",
+      "op": "grant",
+      "instance": "right",
+      "tenant": "A",
+      "generation": 1,
+      "actor": "lab"
+    }
+  },
+  {
+    "command": "attest",
+    "input": {
+      "event_id": "ch-right",
+      "id": "ch-right",
+      "op": "challenge",
+      "instance": "right",
+      "node_uid": "uid-right",
+      "boot_generation": 1,
+      "nonce": "nonce-right",
+      "issued": 1,
+      "expires": 10
+    }
+  },
+  {
+    "command": "attest",
+    "input": {
+      "event_id": "m-right",
+      "id": "m-right",
+      "op": "measure",
+      "challenge": "ch-right",
+      "pool": "restricted",
+      "at": 3,
+      "nonce": "nonce-right",
+      "digest": "gold",
+      "attestation": "a-right",
+      "case": "auto-right"
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "q-right",
+      "id": "q-right",
+      "op": "case",
+      "attestation": "a-right",
+      "reason": "maintenance"
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "s-right",
+      "id": "s-right",
+      "op": "vote",
+      "case": "q-right",
+      "actor": "sec",
+      "role": "security",
+      "at": 5,
+      "decision": "approve"
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "o-right",
+      "id": "o-right",
+      "op": "vote",
+      "case": "q-right",
+      "actor": "ops",
+      "role": "operator",
+      "at": 6,
+      "decision": "approve"
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "g-right",
+      "id": "g-right",
+      "op": "release",
+      "case": "q-right",
+      "tenant": "A",
+      "pool": "restricted",
+      "starts": 22,
+      "expires": 26
+    }
+  },
+  {
+    "command": "instance",
+    "input": {
+      "event_id": "full",
+      "id": "full",
+      "op": "register",
+      "node_uid": "uid-full",
+      "tenant": "A",
+      "cluster": "lab",
+      "generation": 1
+    }
+  },
+  {
+    "command": "instance",
+    "input": {
+      "event_id": "own-full",
+      "id": "own-full",
+      "op": "grant",
+      "instance": "full",
+      "tenant": "A",
+      "generation": 1,
+      "actor": "lab"
+    }
+  },
+  {
+    "command": "attest",
+    "input": {
+      "event_id": "ch-full",
+      "id": "ch-full",
+      "op": "challenge",
+      "instance": "full",
+      "node_uid": "uid-full",
+      "boot_generation": 1,
+      "nonce": "nonce-full",
+      "issued": 1,
+      "expires": 10
+    }
+  },
+  {
+    "command": "attest",
+    "input": {
+      "event_id": "m-full",
+      "id": "m-full",
+      "op": "measure",
+      "challenge": "ch-full",
+      "pool": "restricted",
+      "at": 3,
+      "nonce": "nonce-full",
+      "digest": "gold",
+      "attestation": "a-full",
+      "case": "auto-full"
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "q-full",
+      "id": "q-full",
+      "op": "case",
+      "attestation": "a-full",
+      "reason": "maintenance"
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "s-full",
+      "id": "s-full",
+      "op": "vote",
+      "case": "q-full",
+      "actor": "sec",
+      "role": "security",
+      "at": 5,
+      "decision": "approve"
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "o-full",
+      "id": "o-full",
+      "op": "vote",
+      "case": "q-full",
+      "actor": "ops",
+      "role": "operator",
+      "at": 6,
+      "decision": "approve"
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "g-full",
+      "id": "g-full",
+      "op": "release",
+      "case": "q-full",
+      "tenant": "A",
+      "pool": "restricted",
+      "starts": 20,
+      "expires": 26
+    }
+  },
+  {
+    "command": "instance",
+    "input": {
+      "event_id": "bridge",
+      "id": "bridge",
+      "op": "register",
+      "node_uid": "uid-bridge",
+      "tenant": "A",
+      "cluster": "lab",
+      "generation": 1
+    }
+  },
+  {
+    "command": "instance",
+    "input": {
+      "event_id": "own-bridge",
+      "id": "own-bridge",
+      "op": "grant",
+      "instance": "bridge",
+      "tenant": "A",
+      "generation": 1,
+      "actor": "lab"
+    }
+  },
+  {
+    "command": "attest",
+    "input": {
+      "event_id": "ch-bridge",
+      "id": "ch-bridge",
+      "op": "challenge",
+      "instance": "bridge",
+      "node_uid": "uid-bridge",
+      "boot_generation": 1,
+      "nonce": "nonce-bridge",
+      "issued": 1,
+      "expires": 10
+    }
+  },
+  {
+    "command": "attest",
+    "input": {
+      "event_id": "m-bridge",
+      "id": "m-bridge",
+      "op": "measure",
+      "challenge": "ch-bridge",
+      "pool": "restricted",
+      "at": 3,
+      "nonce": "nonce-bridge",
+      "digest": "gold",
+      "attestation": "a-bridge",
+      "case": "auto-bridge"
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "q-bridge",
+      "id": "q-bridge",
+      "op": "case",
+      "attestation": "a-bridge",
+      "reason": "maintenance"
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "s-bridge",
+      "id": "s-bridge",
+      "op": "vote",
+      "case": "q-bridge",
+      "actor": "sec",
+      "role": "security",
+      "at": 5,
+      "decision": "approve"
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "o-bridge",
+      "id": "o-bridge",
+      "op": "vote",
+      "case": "q-bridge",
+      "actor": "ops",
+      "role": "operator",
+      "at": 6,
+      "decision": "approve"
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "g-bridge",
+      "id": "g-bridge",
+      "op": "release",
+      "case": "q-bridge",
+      "tenant": "A",
+      "pool": "restricted",
+      "starts": 21,
+      "expires": 25
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "primary-full-20",
+      "id": "primary-full-20",
+      "op": "place",
+      "grant": "g-full",
+      "tenant": "A",
+      "pool": "restricted",
+      "at": 20
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "primary-full-21",
+      "id": "primary-full-21",
+      "op": "place",
+      "grant": "g-full",
+      "tenant": "A",
+      "pool": "restricted",
+      "at": 21
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "primary-full-22",
+      "id": "primary-full-22",
+      "op": "place",
+      "grant": "g-full",
+      "tenant": "A",
+      "pool": "restricted",
+      "at": 22
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "primary-full-23",
+      "id": "primary-full-23",
+      "op": "place",
+      "grant": "g-full",
+      "tenant": "A",
+      "pool": "restricted",
+      "at": 23
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "primary-full-24",
+      "id": "primary-full-24",
+      "op": "place",
+      "grant": "g-full",
+      "tenant": "A",
+      "pool": "restricted",
+      "at": 24
+    }
+  },
+  {
+    "command": "quarantine",
+    "input": {
+      "event_id": "primary-full-25",
+      "id": "primary-full-25",
+      "op": "place",
+      "grant": "g-full",
+      "tenant": "A",
+      "pool": "restricted",
+      "at": 25
+    }
+  }
+]
